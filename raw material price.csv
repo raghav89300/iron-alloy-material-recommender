@@ -1,0 +1,32 @@
+element,price_usd_per_kg,price_inr_per_kg,price_date,price_basis,source_url,notes,usd_to_inr_rate,fx_date,fx_source_url
+Fe,0.405,37.3572,2026-11-17,Ferrous scrap benchmark USD/metric tonne converted to USD/kg,https://commodityscope.com/prices/ferrous-scrap,Ferrous scrap proxy; not a pure iron price,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+C,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Si,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Mn,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+P,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+S,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Cr,9.43974,870.7216176,2026-11-19,China 99% chromium average USD/tonne converted to USD/kg,https://www-old.metal.com/Chromium/,China market 99% chromium benchmark,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Mo,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Ni,15.42,1422.3408,2026-11-20,LME cash official midpoint USD/tonne converted to USD/kg,https://www.lme.com/Market-data/Reports-and-data/LME-Official-Prices,Calculated as midpoint of published cash bid and ask,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Cu,12.569,1159.36456,2026-11-20,LME cash official midpoint USD/tonne converted to USD/kg,https://www.lme.com/Market-data/Reports-and-data/LME-Official-Prices,Calculated as midpoint of published cash bid and ask,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+V,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Al,3.1045,286.35907999999995,2026-11-20,LME cash official midpoint USD/tonne converted to USD/kg,https://www.lme.com/Market-data/Reports-and-data/LME-Official-Prices,Calculated as midpoint of published cash bid and ask,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Mg,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Se,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Sn,42.1975,3892.2973999999995,2026-11-20,LME cash official midpoint USD/tonne converted to USD/kg,https://www.lme.com/Market-data/Reports-and-data/LME-Official-Prices,Calculated as midpoint of published cash bid and ask,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+As,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Residuals,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Ti,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Zr,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Nb,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+N,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Co,32.84,3029.1616000000004,2026-11-20,LME cash official midpoint USD/tonne converted to USD/kg,https://www.lme.com/Market-data/Reports-and-data/LME-Official-Prices,Calculated as midpoint of published cash bid and ask,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+W,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Ca,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+B,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+O,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Ta,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Ce,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+La,,,,,,93.3897,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Zn,3.71425,342.60241999999994,2026-11-20,LME cash official midpoint USD/tonne converted to USD/kg,https://www.lme.com/Market-data/Reports-and-data/LME-Official-Prices,Calculated as midpoint of published cash bid and ask,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
+Pb,1.821,167.96903999999998,2026-11-20,LME cash official midpoint USD/tonne converted to USD/kg,https://www.lme.com/Market-data/Reports-and-data/LME-Official-Prices,Calculated as midpoint of published cash bid and ask,92.24,2026-11-25,https://api.frankfurter.app/latest?from=USD&to=INR
